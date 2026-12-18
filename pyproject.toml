@@ -1,0 +1,16 @@
+[project]
+name = "moon-phase"
+version = "0.1.0"
+description = "A Home Screen widget with the moon's phase, how much is lit and the next full moon."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.15"
+dependencies = []
+
+[tool.pyprompt]
+name = "Moon Phase"
+icon = "moonphase.waxing.gibbous"
+color = "indigo"
+requires-version = ">=2.5.1"
+platforms = ["ios"]
+widget = "moon.widget"
